@@ -24,7 +24,8 @@ Required owner settings:
    `master`. The `Branch policy` PR check requires the source to be this
    repository's `develop` branch. Use **Create a merge commit**.
 4. Apply protections to administrators where supported and appropriate. Keep
-   `master` as the default release branch.
+   `develop` as the default during this preview; revisit the default when
+   publishing the first release on `master`.
 
 If the GitHub rules UI supports allowed merge methods per target branch, limit
 `develop` to rebase and `master` to merge commits. Global settings alone do not

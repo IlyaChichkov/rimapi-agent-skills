@@ -4,7 +4,10 @@
 
 SSH permits creating and pushing `master` and `develop`. No GitHub API
 credential was available while preparing the initial skill, so merge-method
-settings and branch protections have **not** been configured or verified.
+settings and branch protections have **not** been configured. A public API
+check after the initial push confirmed that both branches are unprotected;
+`develop` is the current default branch. Merge-method settings were not
+available through that unauthenticated response.
 
 Please apply the settings in [CONTRIBUTING.md](CONTRIBUTING.md). In particular:
 rebase merges and linear history for `develop`, merge commits from `develop`
