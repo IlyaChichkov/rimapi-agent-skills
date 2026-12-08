@@ -1,0 +1,3 @@
+interface:
+  display_name: "RIMAPI"
+  short_description: "Debug and test RimWorld through the RIMAPI HTTP API"
